@@ -65,3 +65,28 @@ Esta consulta solicita que se muestren todas las filas de información almacenad
 ![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/5f4667cb-b220-4ba1-b0b9-d81b207cf535)
 
 # **Filtros y Ordenamiento**
+
+## Ejercicio 6: 
+Mostrar los clientes que se llaman "Juan".
+
+### Codigo:
+`SELECT * FROM CLIENTEPLSQL WHERE NOMBRE LIKE '%Juan%';`
+
+### Explicacion:
+La consulta busca y recupera todos los registros de la tabla "CLIENTEPLSQL" donde el valor en la columna "NOMBRE" contiene la cadena "Juan" en cualquier parte de su contenido. El operador "LIKE" con los signos de porcentaje (%) al principio y al final de "Juan" se utiliza para encontrar coincidencias parciales, lo que significa que recuperará todos los registros que contengan la palabra "Juan" en cualquier posición dentro del campo de nombre. 
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/427bd19e-b758-4d11-bd03-8d9266c68463)
+
+
+## Ejercicio 7: 
+Mostrar los autos de marca "Toyota".
+
+### Codigo:
+`SELECT * FROM AUTOPLSQL WHERE MARCA = 'Toyota';`
+
+### Explicacion:
+La consulta busca y recupera todos los registros de la tabla "AUTOPLSQL" donde el valor en la columna "MARCA" es igual a "Toyota". En otras palabras, esta consulta selecciona todos los registros de automóviles que son de la marca "Toyota", y en este caso en especifico no se encontro ningun registro que cumpla con la condicion de que sea de la marca "Toyota"
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/b43a5e53-45a8-4e29-b328-5d4bce16a52a)
