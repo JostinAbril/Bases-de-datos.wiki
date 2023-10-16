@@ -1,6 +1,7 @@
 Este cuaderno tiene 100 ejercicios que nos ayudarán a aprender cómo usar SQL en Oracle Developer. A continuación, mostramos el código que define la estructura de la base de datos que usamos para estos ejercicios.
 
-"-- Tabla de clientes
+```
+-- Tabla de clientes
 
 CREATE TABLE ClientePLSQL (
     id_cliente NUMBER PRIMARY KEY,
@@ -50,4 +51,5 @@ CREATE TABLE ReservaPLSQL (
     fecha_reserva DATE,
     FOREIGN KEY (id_cliente) REFERENCES ClientePLSQL(id_cliente),
     FOREIGN KEY (id_sucursal) REFERENCES SucursalPLSQL(id_sucursal)
-);"
+);
+```
