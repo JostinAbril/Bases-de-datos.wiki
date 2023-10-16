@@ -38,4 +38,30 @@ Esta consulta solicita que se muestren todas las filas de información almacenad
 ![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/d42e889d-579a-4a3e-a594-e735b5ec7232)
 
 
+## Ejercicio 4: 
+Mostrar todas las sucursales en la tabla "Sucursal".
 
+### Codigo:
+`SELECT * FROM SUCURSALPLSQL;`
+
+### Explicacion:
+Esta consulta solicita que se muestren todas las filas de información almacenada en la tabla SUCURSALPLSQL. Cada fila representa un registro de una sucursal, y el asterisco (*) significa que queremos seleccionar todas las columnas de datos disponibles para cada una de esas sucursales.
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/2caaf374-5395-4bd4-807d-ff6a4f9f34c4)
+
+
+
+## Ejercicio 5: 
+Mostrar todas las reservas en la tabla "Reserva".
+
+### Codigo:
+`SELECT * FROM RESERVAPLSQL;`
+
+### Explicacion:
+Esta consulta solicita que se muestren todas las filas de información almacenada en la tabla RESERVAPLSQL. Cada fila representa un registro de una reserva, y el asterisco (*) significa que queremos seleccionar todas las columnas de datos disponibles para cada una de esas reservas.
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/5f4667cb-b220-4ba1-b0b9-d81b207cf535)
+
+# **Filtros y Ordenamiento**
