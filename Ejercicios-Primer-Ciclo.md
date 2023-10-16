@@ -138,7 +138,8 @@ La consulta busca y recupera todos los registros de la tabla "RESERVAPLSQL" dond
 Mostrar los alquileres con los nombres de los clientes y las marcas de los autos.
 
 ### Codigo:
-`SELECT
+```
+SELECT
 ID_ALQUILER,
 FECHA_INICIO,
 FECHA_FIN,
@@ -146,7 +147,8 @@ CLIENTEPLSQL.NOMBRE AS Nombre_cliente,
 AUTOPLSQL.MARCA AS Marca_auto
 FROM ALQUILERPLSQL
 INNER JOIN CLIENTEPLSQL ON ALQUILERPLSQL.ID_CLIENTE = CLIENTEPLSQL.ID_CLIENTE
-INNER JOIN AUTOPLSQL ON ALQUILERPLSQL.ID_AUTO = AUTOPLSQL.ID_AUTO;`
+INNER JOIN AUTOPLSQL ON ALQUILERPLSQL.ID_AUTO = AUTOPLSQL.ID_AUTO;
+```
 
 ### Explicacion:
 Esta consulta SQL combina datos de varias tablas para obtener información específica sobre alquileres. Se seleccionan las columnas ID_ALQUILER, FECHA_INICIO y FECHA_FIN de la tabla "ALQUILERPLSQL". Además, se obtiene el nombre del cliente de la tabla "CLIENTEPLSQL" y la marca del automóvil de la tabla "AUTOPLSQL".
