@@ -90,3 +90,30 @@ La consulta busca y recupera todos los registros de la tabla "AUTOPLSQL" donde e
 
 ### Resultado de consulta:
 ![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/b43a5e53-45a8-4e29-b328-5d4bce16a52a)
+
+
+
+## Ejercicio 8: 
+Mostrar los alquileres que ocurrieron después de una fecha específica.
+
+### Codigo:
+`SELECT * FROM ALQUILERPLSQL WHERE FECHA_INICIO >= '07-04-23';`
+
+### Explicacion:
+La consulta busca y recupera todos los registros de la tabla "ALQUILERPLSQL" donde el valor en la columna "FECHA_INICIO" sea igual o posterior a la fecha '07-04-23'. Esta consulta se utiliza para seleccionar todos los registros de alquiler que hayan comenzado en o después del 7 de abril de 2023.
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/0cc391e8-2d74-4344-96dd-67bc095caa36)
+
+
+## Ejercicio 9: 
+Mostrar las sucursales ubicadas en "Madrid".
+
+### Codigo:
+`SELECT * FROM SUCURSALPLSQL WHERE PAIS LIKE '%Madrid%';`
+
+### Explicacion:
+La consulta busca y recupera todos los registros de la tabla "SUCURSALPLSQL" donde el valor en la columna "PAIS" contiene la cadena "Madrid" en cualquier parte de su contenido. El operador "LIKE" con los signos de porcentaje (%) al principio y al final de "Madrid" se utiliza para encontrar coincidencias parciales, lo que significa que recuperará todos los registros de sucursales cuyo país incluya "Madrid" en cualquier posición dentro del campo de país en la base de datos.   En este caso tampoco hay registros de ninguna sucursal en "Madrid"
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/d0dd1f49-7e21-482e-8b7d-aeba450a4bff)
