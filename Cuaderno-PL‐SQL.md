@@ -1,1 +1,1 @@
-Este cuaderno tiene 100 ejercicios que te ayudarán a aprender cómo usar SQL en Oracle Developer. A continuación, mostramos el código que define la estructura de la base de datos que usamos para estos ejercicios.
+Este cuaderno tiene 100 ejercicios que nos ayudarán a aprender cómo usar SQL en Oracle Developer. A continuación, mostramos el código que define la estructura de la base de datos que usamos para estos ejercicios.
