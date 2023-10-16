@@ -113,7 +113,45 @@ Mostrar las sucursales ubicadas en "Madrid".
 `SELECT * FROM SUCURSALPLSQL WHERE PAIS LIKE '%Madrid%';`
 
 ### Explicacion:
-La consulta busca y recupera todos los registros de la tabla "SUCURSALPLSQL" donde el valor en la columna "PAIS" contiene la cadena "Madrid" en cualquier parte de su contenido. El operador "LIKE" con los signos de porcentaje (%) al principio y al final de "Madrid" se utiliza para encontrar coincidencias parciales, lo que significa que recuperará todos los registros de sucursales cuyo país incluya "Madrid" en cualquier posición dentro del campo de país en la base de datos.   En este caso tampoco hay registros de ninguna sucursal en "Madrid"
+La consulta busca y recupera todos los registros de la tabla "SUCURSALPLSQL" donde el valor en la columna "PAIS" contiene la cadena "Madrid" en cualquier parte de su contenido. El operador "LIKE" con los signos de porcentaje (%) al principio y al final de "Madrid" se utiliza para encontrar coincidencias parciales, lo que significa que recuperará todos los registros de sucursales cuyo país incluya "Madrid" en cualquier posición dentro del campo de país en la base de datos.   En este caso tampoco hay registros de ninguna sucursal en "Madrid".
 
 ### Resultado de consulta:
 ![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/d0dd1f49-7e21-482e-8b7d-aeba450a4bff)
+
+
+## Ejercicio 10: 
+Mostrar las reservas realizadas por un cliente específico.
+
+### Codigo:
+`SELECT * FROM RESERVAPLSQL WHERE ID_CLIENTE = '16';`
+
+### Explicacion:
+La consulta busca y recupera todos los registros de la tabla "RESERVAPLSQL" donde el valor en la columna "ID_CLIENTE" sea igual a '16'. Esta consulta se utiliza para seleccionar todos los registros de reservas que están asociados al cliente con un ID igual a 16 en la base de datos. 
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/4f621355-b06f-4c30-9833-b62b1bfd5fc3)
+
+
+# **Join y Relaciones**
+
+## Ejercicio 11: 
+Mostrar los alquileres con los nombres de los clientes y las marcas de los autos.
+
+### Codigo:
+`SELECT
+ID_ALQUILER,
+FECHA_INICIO,
+FECHA_FIN,
+CLIENTEPLSQL.NOMBRE AS Nombre_cliente,
+AUTOPLSQL.MARCA AS Marca_auto
+FROM ALQUILERPLSQL
+INNER JOIN CLIENTEPLSQL ON ALQUILERPLSQL.ID_CLIENTE = CLIENTEPLSQL.ID_CLIENTE
+INNER JOIN AUTOPLSQL ON ALQUILERPLSQL.ID_AUTO = AUTOPLSQL.ID_AUTO;`
+
+### Explicacion:
+Esta consulta SQL combina datos de varias tablas para obtener información específica sobre alquileres. Se seleccionan las columnas ID_ALQUILER, FECHA_INICIO y FECHA_FIN de la tabla "ALQUILERPLSQL". Además, se obtiene el nombre del cliente de la tabla "CLIENTEPLSQL" y la marca del automóvil de la tabla "AUTOPLSQL".
+
+La parte "INNER JOIN" se utiliza para unir las tablas de manera que los registros en la tabla "ALQUILERPLSQL" con el mismo ID de cliente en la tabla "CLIENTEPLSQL" y el mismo ID de automóvil en la tabla "AUTOPLSQL" se combinen. Esto permite vincular información relacionada en estas tablas y mostrarla en la misma fila de resultados. En resumen, esta consulta proporciona información detallada sobre los alquileres, incluyendo el nombre del cliente y la marca del automóvil asociados a cada alquiler.
+
+### Resultado de consulta:
+![image](https://github.com/JostinAbril/Bases-de-datos/assets/98104458/1cb9f39e-01ef-417c-8012-145a8795c9ee)
